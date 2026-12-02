@@ -1,0 +1,187 @@
+css
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background: linear-gradient(68.15deg, #ffffff 16.62%, #dad6d5 85.61%);
+    min-height: 100vh;
+}
+
+/* Coluna principal: 1200px de página - 48px de margem em cada lado = 1104px */
+.caixa-por-fora {
+    width: 1104px;
+    max-width: 100%;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+}
+
+.menu-logo {
+    width: 220px;
+    height: 72px;
+    object-fit: contain;
+}
+
+.menu-lista-nav {
+    width: 720px;
+    height: 52px;
+    padding: 0 24px;
+    background-color: #00040a;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-lista1 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.menu-lista1:hover {
+    color: #ee710a;
+    cursor: pointer;
+}
+
+/* Destaque: 1104px com padding de 20px = imagem de 1064px */
+.destaque {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.destaque-imagem {
+    display: block;
+    width: 1064px;
+    max-width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.destaque-imagem:hover {
+    color: #fc2601;
+    cursor: pointer;
+}
+
+/* Três miniaturas com 16px entre elas: (1064 - 32) / 3 = 344px cada */
+
+.miniaturas {
+    display: flex;
+    gap: 16px;
+}
+
+.miniatura-imagem {
+    flex: 1;
+    min-width: 0;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.miniatura-imagem:hover {
+    color: #fc2601;
+    cursor: pointer;
+}
+
+/* Três cards com 24px entre eles: (1104 - 48) / 3 = 352px cada */
+.cards-texto {
+    display: flex;
+    gap: 24px;
+}
+
+.card-texto{
+    flex: 1;
+    height: 220px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card-texto h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+}
+
+
+.botao {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 8px 16px;
+    border: 1px solid #111827;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+}
+.botao:hover{
+    color: #fc2601;
+    cursor: pointer;
+}
+.rodape {
+    text-align: center;
+    padding: 24px 0;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.rodpe-fora {
+    display: flex;
+    height: 72px;
+}
+
+.rodape-fora {
+    width: 1104px;
+    max-width: 100%;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.rodape-caixa {
+    width: 1064px;
+    height: 52px;
+    padding: 0 24px;
+    background-color: #000000;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.rodape-caixa-texto1:hover{
+    color: #fc2601;
+    cursor: pointer;
+}
+
+.menu-lista1 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+}

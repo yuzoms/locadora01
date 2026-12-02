@@ -9,19 +9,72 @@
 
 body {
     font-size: 100%;
-    background: linear-gradient(68.15deg, #2F2325 16.62%, #8E5D52 85.61%);
+    background: linear-gradient(68.15deg, #ffffff 16.62%, #dad6d5 85.61%);
+    border: #000000;
+    border-radius: 20;
+
+.caixa-po-fora {
+    width: 1104px;
+    max-width: 100%;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
 }
 .menu {
     display: flex;
-    background-color: black;
-    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
-    justify-content: space-around;
-    padding: 24px;
+    height: 72px;
 }
 
 .menu-logo {
-    width: 220px;
+    width: 72px;
     height: 72px;
     object-fit: cover
+}
+.menu-lista-nav {
+    display: flex;
+    gap: 10px 35px;
+    }
+
+.menu-lista1 {
+  font-family: "Montserrat", sans-serif;
+  color: #fcfafa;
+  font-weight: 400;
+  font-style: 40px;
+  gap: 10px 30px;
+  
+}
+
+.menu-lista1:hover { color: #ee710a;
+  cursor: pointer; }
+
+
+.outdoor{
+    border: #ee710a;
+}
+
+.rodape{
+    padding: 32px;
+    border-top: 0.4px  solid #FFF2E7;
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px 100px;
+}
+
+.rodape-texto {
+    font-family: "Montserrat", sans-serif;
+  color: #fcfafa;
+  font-weight: 400;
+  font-style: 40px;
+  gap: 10px 30px;
+    height: 48px;
+    display: block;
+    margin: 0 auto;
 }
